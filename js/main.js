@@ -92,13 +92,13 @@
       quick_interest: "Interés",
       quick_interest_value: "Frontend · Backend · IA",
       quick_availability: "Disponibilidad",
-      quick_availability_value: "Prácticas Preprofesionales 2026",
+      quick_availability_value: "Oportunidades laborales · Junior",
 
       // Terminal
       terminal_aria: "Resumen en estilo terminal",
       terminal_title: "system-status",
       terminal_block:
-        'jh@portfolio:~$ whoami\nJhoan Hernández\njh@portfolio:~$ cat focus.txt\nFrontend · Backend · Datos · IA · Redes\njh@portfolio:~$ echo "Abierto a prácticas"\n✔',
+        'jh@portfolio:~$ whoami\nJhoan Hernández\njh@portfolio:~$ cat focus.txt\nFrontend · Backend · Datos · IA · Redes\njh@portfolio:~$ echo "Disponible para oportunidades laborales"\n✔',
 
       // About
       about_title: "Sobre mí",
@@ -110,8 +110,8 @@
       y consumo de <strong>APIs</strong>. En frontend, trabajo con <strong>HTML/CSS/JavaScript</strong> aplicando diseño responsivo.
       Uso <strong>Git/GitHub</strong> para control de versiones y flujo de trabajo.`,
 
-      about_p3: `Busco <strong>Prácticas Preprofesionales 2026</strong> en desarrollo de software (frontend, backend o full-stack),
-      donde pueda aportar con proyectos reales, aprender del equipo y mejorar continuamente.`,
+      about_p3: `Estoy disponible para <strong>oportunidades laborales Junior</strong> en desarrollo de software (frontend, backend o full-stack),
+      donde pueda aportar con proyectos reales y seguir creciendo profesionalmente.`,
       
       // Skills
       skills_title: "Habilidades",
@@ -151,10 +151,30 @@
       radar_li1: "ETL: extracción, guardado y actualización de datos",
       radar_li2: "API: endpoints para KPIs, actividad y filtros por fecha",
       radar_li3: "Visualización: métricas, tabla y gráficos",
-      radar_img_alt: "Captura del dashboard Radar IA",
-      btn_code: "Código",
+       radar_img_alt: "Captura del dashboard Radar IA",
+       btn_code: "Código",
 
-      research_title: "Investigación — Detección de EPP en tiempo real (YOLO)",
+       gicagen_title: "GicaGen — Generador de borradores de tesis con IA",
+       pill_backend: "Backend + IA",
+       gicagen_desc:
+         "Plataforma web para tesistas que automatiza la redacción inicial de proyectos de tesis mediante IA generativa, ejecutando tareas asíncronas con control de tokens y exportación a DOCX/PDF.",
+       gicagen_li1: "Generación estructurada por capítulos con control de tokens y presupuesto de IA.",
+       gicagen_li2: "Ejecución de generación en segundo plano con seguimiento en vivo del progreso.",
+       gicagen_li3: "Persistencia en SQLite y exportación a formatos institucionales mediante microservicio DOCX/PDF.",
+       gicagen_img_alt: "Captura del panel de GicaGen con métricas de ahorro de tiempo (~45h), tokens y proyectos de tesis.",
+       gicagen_impact: "Qué resuelve: elimina el bloqueo ante la página en blanco y ahorra ~45 horas en la redacción inicial de tesis, entregando un borrador metodológico estructurado.",
+
+       gicatesis_title: "GicaTesis — Plataforma de formatos académicos",
+       pill_engineering: "Software Engineering",
+       gicatesis_desc:
+         "Plataforma para gestionar formatos universitarios y generar documentos DOCX/PDF mediante un motor de bloques y una API web.",
+       gicatesis_li1: "Backend con FastAPI, módulos de catálogo, formatos, referencias, administración y API v1.",
+       gicatesis_li2: "Motor de renderizado que transforma datos estructurados en documentos DOCX/PDF.",
+       gicatesis_li3: "Documentación técnica, validación de datos y pruebas automatizadas.",
+       gicatesis_img_alt: "Captura del catálogo de GicaTesis, con accesos a estructura, carátulas y referencias bibliográficas.",
+       gicatesis_impact: "Qué resuelve: centraliza reglas y formatos académicos para producir documentos consistentes a partir de información estructurada.",
+
+       research_title: "Investigación — Detección de EPP en tiempo real (YOLO)",
       pill_inprogress: "Investigación",
       research_desc:
         'Detección de equipo de protección personal (EPP) en entornos industriales mediante Deep Learning. <span class="muted">2025–Actual</span><br />YOLO (v8/v5) · Edge Computing · App en tiempo real (webcam)',
@@ -199,7 +219,7 @@
       contact_subtitle: "Fácil de encontrarte. Sin complicaciones.",
       contact_talk_title: "Hablemos",
       contact_talk_p:
-        "Si te interesa mi perfil para prácticas o proyectos, puedes escribirme por email o LinkedIn.",
+        "Si te interesa mi perfil para una oportunidad laboral o un proyecto, puedes escribirme por email o LinkedIn.",
       btn_send_email: "Enviar correo",
 
       // Form
@@ -268,13 +288,13 @@
       quick_interest: "Focus",
       quick_interest_value: "Frontend · Backend · AI",
       quick_availability: "Availability",
-      quick_availability_value: "Pre-professional internships 2026",
+      quick_availability_value: "Job opportunities · Junior roles",
 
       // Terminal
       terminal_aria: "Terminal-style summary",
       terminal_title: "system-status",
       terminal_block:
-        'jh@portfolio:~$ whoami\nJhoan Hernández\njh@portfolio:~$ cat focus.txt\nFrontend · Backend · Data · AI · Networks\njh@portfolio:~$ echo "Open to internships"\n✔',
+        'jh@portfolio:~$ whoami\nJhoan Hernández\njh@portfolio:~$ cat focus.txt\nFrontend · Backend · Data · AI · Networks\njh@portfolio:~$ echo "Open to job opportunities"\n✔',
 
       // About
       about_title: "About",
@@ -287,8 +307,8 @@
       and consuming <strong>APIs</strong>. On the frontend, I work with <strong>HTML/CSS/JavaScript</strong> applying responsive design.
       I use <strong>Git/GitHub</strong> for version control and workflow.`,
 
-      about_p3: `I'm looking for <strong>2026 Pre-professional Internships</strong> in software development (frontend, backend, or full-stack),
-      where I can contribute with real projects, learn from the team, and continuously improve.`,
+      about_p3: `I'm available for <strong>Junior job opportunities</strong> in software development (frontend, backend, or full-stack),
+      where I can contribute to real projects and keep growing professionally.`,
       
       // Skills
       skills_title: "Skills",
@@ -328,10 +348,30 @@
       radar_li1: "ETL: extract, store, and update data",
       radar_li2: "API: endpoints for KPIs, activity, and date filters",
       radar_li3: "Visualization: metrics, table, and charts",
-      radar_img_alt: "Radar IA dashboard screenshot",
-      btn_code: "Code",
+       radar_img_alt: "Radar IA dashboard screenshot",
+       btn_code: "Code",
 
-      research_title: "Research — Real-time PPE detection (YOLO)",
+       gicagen_title: "GicaGen — AI Thesis Proposal & Draft Generator",
+       pill_backend: "Backend + AI",
+       gicagen_desc:
+         "Web platform for thesis researchers that automates early thesis drafting via generative AI, running background tasks with token budget control and DOCX/PDF export.",
+       gicagen_li1: "Structured chapter-by-chapter generation with token and AI budget management.",
+       gicagen_li2: "Background execution with live progress tracking for long generation runs.",
+       gicagen_li3: "SQLite persistence and export to institutional formats via a DOCX/PDF microservice.",
+       gicagen_img_alt: "Screenshot of the GicaGen dashboard showing time-saving metrics (~45h), token usage, and thesis generation projects.",
+       gicagen_impact: "What it solves: overcomes blank-page paralysis and saves ~45 hours in initial thesis drafting, delivering a structured methodological draft ready for academic review.",
+
+       gicatesis_title: "GicaTesis — Academic format platform",
+       pill_engineering: "Software Engineering",
+       gicatesis_desc:
+         "Platform for managing university formats and generating DOCX/PDF documents through a block engine and a web API.",
+       gicatesis_li1: "FastAPI backend with catalog, formats, references, administration, and v1 API modules.",
+       gicatesis_li2: "Rendering engine that transforms structured data into DOCX/PDF documents.",
+       gicatesis_li3: "Technical documentation, data validation, and automated tests.",
+       gicatesis_img_alt: "Screenshot of the GicaTesis catalog, with access to structure, covers, and bibliography references.",
+       gicatesis_impact: "What it solves: it centralizes academic rules and formats to produce consistent documents from structured information.",
+
+       research_title: "Research — Real-time PPE detection (YOLO)",
       pill_inprogress: "investigation",
       research_desc:
         'Personal protective equipment (PPE) detection in industrial environments using Deep Learning. <span class="muted">2025–Present</span><br />YOLO (v8/v5) · Edge Computing · Real-time app (webcam)',
@@ -376,7 +416,7 @@
       contact_subtitle: "Easy to reach. No hassle.",
       contact_talk_title: "Let’s talk",
       contact_talk_p:
-        "If you're interested in my profile for internships or projects, you can reach me via email or LinkedIn.",
+        "If you're interested in my profile for a job opportunity or project, you can reach me via email or LinkedIn.",
       btn_send_email: "Send email",
 
       // Form

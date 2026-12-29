@@ -1,0 +1,6 @@
+# Dependencias y salida de compilación de Vite
+node_modules/
+dist/
+
+# Archivos temporales de comprobación local
+tmp/
