@@ -3,21 +3,24 @@
 
   <url>
     <loc>https://mikehernandez-bit.github.io/</loc>
-    <lastmod>2026-01-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://mikehernandez-bit.github.io/assets/docs/CV-Jhoan-Hernandez.pdf</loc>
-    <lastmod>2026-01-09</lastmod>
+    <loc>https://mikehernandez-bit.github.io/docs/CV-Jhoan-Hernandez.pdf</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://mikehernandez-bit.github.io/assets/certs/scrum-fundamentals-certified.pdf</loc>
-    <lastmod>2026-01-09</lastmod>
+    <loc>https://mikehernandez-bit.github.io/docs/CV-Jhoan-Hernandez-EN.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://mikehernandez-bit.github.io/certs/ScrumFundamentalsCertified.pdf</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
