@@ -103,6 +103,11 @@ const content = {
         role: "Pasantía nacional universitaria",
         organization: "Universidad Nacional de San Antonio Abad del Cusco",
         start: { date: "2025-09", label: "set. 2025" },
+        highlights: [
+          "Obtuve por concurso una subvención de la Universidad Nacional del Santa para una pasantía de un mes.",
+          "Documenté la infraestructura de 11 laboratorios (equipos, red y software) y entrevisté al personal de soporte y de TI.",
+          "Comparé ambas universidades (plan de estudios y plataformas) y propuse mejoras en un informe técnico.",
+        ],
         certificate: placementCertificate,
       },
     ],
@@ -292,6 +297,11 @@ const content = {
         role: "National academic stay",
         organization: "Universidad Nacional de San Antonio Abad del Cusco, Peru",
         start: { date: "2025-09", label: "Sep 2025" },
+        highlights: [
+          "Won a competitive grant from Universidad Nacional del Santa for a one-month academic stay.",
+          "Documented the infrastructure of 11 computer labs (hardware, network and software) and interviewed the IT staff.",
+          "Compared both universities (curricula and platforms) and proposed improvements in a technical report.",
+        ],
         certificate: placementCertificate,
       },
     ],
