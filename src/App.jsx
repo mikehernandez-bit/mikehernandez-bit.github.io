@@ -32,7 +32,7 @@ function Header({ t, lang, setLang, theme, setTheme, motion, motionPreference, s
   }, [open]);
   return <header className="site-header" ref={root}>
     <div className="container header-inner">
-      <a className="brand" href="#top" aria-label={t.home}><span className="brand-mark">jh<span>.</span></span><span className="brand-caption">JHOAN HERNÁNDEZ<span>SOFTWARE DEVELOPER</span></span></a>
+      <a className="brand" href="#top" aria-label={t.home}><span className="brand-mark">jh<span>.</span></span><span className="brand-caption">JHOAN HERNANDEZ<span>SOFTWARE DEVELOPER</span></span></a>
       <nav className="desktop-nav" aria-label={t.navLabel}>{mainNav.map((id) => <a key={id} href={`#${id}`} aria-current={active === id ? 'location' : undefined}>{t.nav[id]}</a>)}</nav>
       <div className="header-tools">
         <button className="icon-button command-trigger" onClick={onCommands} aria-label={t.commands} title={t.commands}><Icon name="search" /></button>
@@ -61,19 +61,19 @@ function Hero({ t, cv }) {
       <div className="portrait-stage" ref={portraitVisibility} data-running={isVisible}>
         <div className="portrait-orbit orbit-one" aria-hidden="true" /><div className="portrait-orbit orbit-two" aria-hidden="true" />
         <span className="portrait-coordinate mono" aria-hidden="true">01 / JH</span>
-        <figure className="portrait"><div className="portrait-frame"><img src={assetUrl('/img/avatar.jpg')} alt={t.portrait} width="540" height="792" fetchPriority="high" /></div><figcaption><span>Jhoan Hernández</span><span className="mono">{t.location} · UNS</span></figcaption></figure>
+        <figure className="portrait"><div className="portrait-frame"><img src={assetUrl('/img/avatar.jpg')} alt={t.portrait} width="540" height="792" fetchPriority="high" /></div><figcaption><span>Mike Jhoan Hernandez Chala</span><span className="mono">{t.location} · UNS</span></figcaption></figure>
         <div className="portrait-note"><Icon name="code" /><div><span className="mono">{t.focus}</span><strong>{t.role}</strong></div></div>
         <span className="portrait-axis mono" aria-hidden="true">BUILD WITH PURPOSE / 2026</span>
       </div>
     </div>
-    <div className="container hero-bottom"><span>{t.heroFoot}</span><a href="#about">{t.scroll}<Icon name="down" /></a><span className="mono">JAVA · PYTHON · REACT</span></div>
+    <div className="container hero-bottom"><span>{t.heroFoot}</span><a href="#about">{t.scroll}<Icon name="down" /></a><span className="mono">PYTHON · JAVA · SQL</span></div>
   </section>;
 }
 
 function ProjectCard({ project, index, t, onImage, featured }) {
   const portfolioVisual = <div className="portfolio-project-visual" aria-label={t.portfolioPreview}>
     <div className="portfolio-preview-top"><span className="brand-mark">jh<span>.</span></span><span className="mono">PORTAFOLIO / 2026</span><span className="portfolio-preview-menu" aria-hidden="true">⌘</span></div>
-    <div className="portfolio-preview-body"><span className="availability"><span aria-hidden="true" />{t.available}</span><p className="mono">FULL STACK DEVELOPER · UNS</p><strong>{t.hello}<em> Jhoan.</em></strong><span className="portfolio-preview-line" /><small>{t.portfolioPreviewNote}</small></div>
+    <div className="portfolio-preview-body"><span className="availability"><span aria-hidden="true" />{t.available}</span><p className="mono">{t.badge}</p><strong>{t.hello}<em> Jhoan.</em></strong><span className="portfolio-preview-line" /><small>{t.portfolioPreviewNote}</small></div>
   </div>;
   return <article className={`project-card ${featured ? 'project-featured' : ''}`}>
     <div className="project-visual">
@@ -193,7 +193,7 @@ export default function App() {
     document.documentElement.dataset.theme = theme;
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0d1512' : '#f0f1e9');
   }, [theme]);
-  useEffect(() => { document.documentElement.lang = lang; document.title = `Jhoan Hernández | ${lang === 'es' ? 'Desarrollo de software' : 'Software Developer'}`; }, [lang]);
+  useEffect(() => { document.documentElement.lang = lang; document.title = `Jhoan Hernandez | ${lang === 'es' ? 'Desarrollo de software' : 'Software Developer'}`; }, [lang]);
   useEffect(() => { document.documentElement.dataset.motion = motion ? 'on' : 'off'; }, [motion]);
   useEffect(() => {
     const onKey = (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); if (!image) setCommands((open) => !open); } };
@@ -218,7 +218,7 @@ export default function App() {
       <section id="certs" className="section" aria-labelledby="certs-title"><div className="container"><Reveal motion={motion}><SectionHeading id="certs" number="06" eyebrow={t.certsEyebrow} title={t.certsTitle} description={t.certsDesc} /></Reveal><div className="cert-grid">{content.certificates.map((cert, i) => <Reveal motion={motion} delay={(i % 3) * 60} key={cert.id}><article className="cert-card"><div className="cert-top"><Icon name="certificate" /><span className="mono">{number(i + 1)} / PDF</span></div><h3>{cert.title}</h3><p>{cert.meta}</p><a className="cert-preview" href={assetUrl(cert.pdf)} target="_blank" rel="noopener noreferrer" aria-label={`${cert.certificateLabel ?? t.certificate}: ${cert.title}`}><img src={assetUrl(cert.preview)} alt={`${t.preview} ${cert.title}`} loading="lazy" decoding="async" width="400" height="280" /><span>{cert.certificateLabel ?? t.certificate}<Icon name="external" /></span></a></article></Reveal>)}</div></div></section>
       <Contact t={t} />
     </main>
-    <footer className="site-footer"><div className="container"><a className="footer-brand" href="#top">jh<span>.</span></a><p>© {new Date().getFullYear()} Jhoan Hernández<span>{t.footer}</span></p><button className="footer-command" onClick={() => setCommands(true)}>{t.keyboard} <kbd>Ctrl / ⌘ K</kbd></button><a className="back-top" href="#top">{t.top}<Icon name="down" /></a></div></footer>
+    <footer className="site-footer"><div className="container"><a className="footer-brand" href="#top">jh<span>.</span></a><p>© {new Date().getFullYear()} Mike Jhoan Hernandez Chala<span>{t.footer}</span></p><button className="footer-command" onClick={() => setCommands(true)}>{t.keyboard} <kbd>Ctrl / ⌘ K</kbd></button><a className="back-top" href="#top">{t.top}<Icon name="down" /></a></div></footer>
     {commands && <CommandPalette t={t} cv={content.cv} onClose={() => setCommands(false)} />}
     {image && <ImageGallery projects={content.projects} currentId={image} onChange={setImage} onClose={() => setImage(null)} t={t} />}
   </>;

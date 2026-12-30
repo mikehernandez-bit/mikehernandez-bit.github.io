@@ -1,4 +1,4 @@
-# Portafolio — Jhoan Hernández
+# Portafolio — Jhoan Hernandez
 
 Portafolio personal de un egresado de Ingeniería de Sistemas e Informática de la Universidad Nacional del Santa que busca puesto junior, trainee o de prácticas profesionales. Presenta experiencia, proyectos, capturas reales, habilidades, certificados y contacto.
 
@@ -79,4 +79,4 @@ Mantén las descripciones de proyectos y resultados respaldadas por evidencia. A
 
 El contacto utiliza servicios externos o el cliente de correo del visitante; este repositorio no contiene un backend de envío. Las preferencias de tema, idioma y movimiento se guardan localmente cuando el navegador lo permite. El tema se aplica antes del primer renderizado. Las animaciones respetan `prefers-reduced-motion` y tienen un control de pausa; las órbitas decorativas también se pausan fuera de pantalla o con la pestaña oculta.
 
-© Jhoan Hernández
+© Jhoan Hernandez

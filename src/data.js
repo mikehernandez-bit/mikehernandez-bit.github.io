@@ -1,5 +1,5 @@
 export const profile = {
-  name: "Jhoan Hernández",
+  name: "Jhoan Hernandez",
   email: "ing.mikehernandez@gmail.com",
   github: "https://github.com/mikehernandez-bit",
   linkedin: "https://www.linkedin.com/in/jhoan-hern%C3%A1ndez-10a779230",
@@ -22,7 +22,6 @@ const projectAssets = {
     id: "tourismcloud", name: "TourismCloud AI", category: "web",
     image: "/img/tourismcloud-app.jpg",
     tags: ["Laravel", "PHP 8.4", "PostgreSQL", "Tailwind CSS"],
-    codeUrl: "https://tourismai.cloud",
   },
   siget: {
     id: "siget", name: "SIGET-UNS", category: "web", visualType: "requests",
@@ -41,13 +40,11 @@ const projectAssets = {
     id: "radar", name: "Radar IA", category: "web",
     image: "/img/radar-ia-dashboard.png",
     tags: ["Python", "Flask", "MongoDB", "ETL"],
-    codeUrl: profile.github, codeLabel: "GitHub",
   },
   bazar: {
     id: "bazar", name: "Bazar · El Karnaval", category: "web",
     image: "/img/bazar-karnaval.png",
     tags: ["Java", "Spring Boot", "PostgreSQL", "Stripe"],
-    codeUrl: profile.github, codeLabel: "GitHub",
   },
   yolo: {
     id: "yolo", name: "YOLO · EPP", category: "research",
@@ -114,7 +111,7 @@ const content = {
         ...projectAssets.gicagen,
         label: "Backend + IA",
         subtitle: "Automatización de borradores y planes de tesis con IA.",
-        description: "Plataforma web para tesistas e investigadores que automatiza la redacción inicial de proyectos de tesis con IA. Procesa las tareas en segundo plano y controla el consumo de tokens.",
+        description: "Plataforma web que automatiza con IA la redacción inicial de proyectos de tesis. Desarrollé su backend, con el equipo de sistemas, durante mis prácticas en GICA. Procesa las tareas en segundo plano y controla el consumo de tokens.",
         impact: "Genera el borrador por capítulos, muestra el avance en tiempo real y entrega archivos DOCX y PDF en 9 formatos institucionales mediante GicaTesis.",
         imageAlt: "Captura real del panel de GicaGen con el consumo de tokens y la lista de documentos recientes",
         highlights: [
@@ -147,9 +144,8 @@ const content = {
         imageAlt: "Captura real de la portada de TourismCloud AI con su buscador de actividades y rutas",
         highlights: [
           "Integré el panel con la agenda y los itinerarios de viaje.",
-          "La versión final del equipo funciona en Google Cloud y AWS.",
+          "El equipo desplegó la versión final en Google Cloud y AWS.",
         ],
-        codeLabel: "Ver sitio",
       },
       {
         ...projectAssets.siget,
@@ -177,9 +173,9 @@ const content = {
       {
         ...projectAssets.vocabulario,
         name: "Recomendador de vocabulario",
-        label: "Investigación · En desarrollo",
+        label: "Investigación · Prototipo",
         subtitle: "Una palabra nueva por oración.",
-        description: "Creamos este prototipo en grupo durante la pasantía en Hokkaido. Sigue en desarrollo y todavía no se ha probado con estudiantes.",
+        description: "Creamos este prototipo en grupo durante la pasantía en Hokkaido. Es una primera versión y todavía no se ha probado con estudiantes.",
         impact: "Elige oraciones de subtítulos con una sola palabra nueva para el estudiante y programa repasos.",
         highlights: [
           "Procesamiento de subtítulos en Python con spaCy y SudachiPy.",
@@ -239,7 +235,7 @@ const content = {
       },
     ],
     skills: [
-      { id: "languages", title: "Lenguajes", items: ["Java", "Python", "JavaScript", "HTML", "CSS"] },
+      { id: "languages", title: "Lenguajes", items: ["Python", "Java", "JavaScript", "SQL", "HTML", "CSS"] },
       { id: "backend", title: "Backend", items: ["Spring Boot", "Flask", "FastAPI", "REST APIs"] },
       { id: "data", title: "Bases de datos", items: ["PostgreSQL", "SQL Server", "MongoDB", "SQLite"] },
       { id: "ai", title: "Datos e IA", items: ["NumPy", "Pandas", "Matplotlib", "YOLO"] },
@@ -255,7 +251,7 @@ const content = {
       { title: "Pasantía académica en la Universidad de Hokkaido", meta: "Universidad Nacional del Santa · dic. 2026" },
       { title: "Constancia de prácticas preprofesionales", meta: "GICA Certification S.A.C. · 600 horas · oct. 2026", certificateLabel: "Ver constancia" },
       { title: "Scrum Fundamentals Certified", meta: "SCRUMstudy · dic. 2025" },
-      { title: "SQL Server · Base de Datos", meta: "Universidad Nacional de Ingeniería · mar. 2025" },
+      { title: "SQL Server · Base de Datos 2", meta: "Universidad Nacional de Ingeniería · mar. 2025" },
       { title: "Conceptos básicos de redes", meta: "Cisco Networking Academy · ago. 2025" },
       { title: "Introducción a Cisco Packet Tracer", meta: "Cisco Networking Academy · ago. 2025" },
       { title: "Pasantía Nacional Universitaria", meta: "Universidad Nacional del Santa · dic. 2025" },
@@ -304,7 +300,7 @@ const content = {
         ...projectAssets.gicagen,
         label: "Backend + AI",
         subtitle: "AI-assisted thesis proposal and draft automation.",
-        description: "A web platform for thesis students and researchers that automates the initial drafting of thesis proposals with AI. It runs the work in the background and tracks token usage.",
+        description: "A web platform that automates the initial drafting of thesis proposals with AI. I developed its backend, with the systems team, during my internship at GICA. It runs the work in the background and tracks token usage.",
         impact: "Generates the draft chapter by chapter, shows progress in real time and delivers DOCX and PDF files in 9 institutional formats through GicaTesis.",
         imageAlt: "Actual GicaGen dashboard with token usage and the list of recent documents",
         highlights: [
@@ -337,9 +333,8 @@ const content = {
         imageAlt: "Actual TourismCloud AI home page with its activity and route search",
         highlights: [
           "I connected the dashboard with the trip schedule and itineraries.",
-          "The team's final version runs on Google Cloud and AWS.",
+          "The team deployed the final version on Google Cloud and AWS.",
         ],
-        codeLabel: "Visit site",
       },
       {
         ...projectAssets.siget,
@@ -367,9 +362,9 @@ const content = {
       {
         ...projectAssets.vocabulario,
         name: "Vocabulary recommender",
-        label: "Research · In progress",
+        label: "Research · Prototype",
         subtitle: "One new word per sentence.",
-        description: "We created this prototype as a group during the research stay in Hokkaido. It is still in development and has not been tested with students yet.",
+        description: "We created this prototype as a group during the research stay in Hokkaido. It is a first version and has not been tested with students yet.",
         impact: "Picks subtitle sentences with a single word that is new to the student and schedules reviews.",
         highlights: [
           "Subtitle processing in Python with spaCy and SudachiPy.",
@@ -429,7 +424,7 @@ const content = {
       },
     ],
     skills: [
-      { id: "languages", title: "Languages", items: ["Java", "Python", "JavaScript", "HTML", "CSS"] },
+      { id: "languages", title: "Languages", items: ["Python", "Java", "JavaScript", "SQL", "HTML", "CSS"] },
       { id: "backend", title: "Backend", items: ["Spring Boot", "Flask", "FastAPI", "REST APIs"] },
       { id: "data", title: "Databases", items: ["PostgreSQL", "SQL Server", "MongoDB", "SQLite"] },
       { id: "ai", title: "Data & AI", items: ["NumPy", "Pandas", "Matplotlib", "YOLO"] },
@@ -445,10 +440,10 @@ const content = {
       { title: "Academic Stay at Hokkaido University", meta: "Universidad Nacional del Santa · Dec 2026" },
       { title: "Internship Completion Record", meta: "GICA Certification S.A.C. · 600 hours · Oct 2026", certificateLabel: "View record (Spanish)" },
       { title: "Scrum Fundamentals Certified", meta: "SCRUMstudy · Dec 2025" },
-      { title: "SQL Server · Databases", meta: "Universidad Nacional de Ingeniería · Mar 2025" },
+      { title: "SQL Server · Databases 2", meta: "Universidad Nacional de Ingeniería · Mar 2025" },
       { title: "Networking Basics", meta: "Cisco Networking Academy · Aug 2025" },
-      { title: "Introduction to Cisco Packet Tracer", meta: "Cisco Networking Academy · Aug 2025" },
-      { title: "National University Academic Placement", meta: "Universidad Nacional del Santa · Dec 2025" },
+      { title: "Getting Started with Cisco Packet Tracer", meta: "Cisco Networking Academy · Aug 2025" },
+      { title: "National Academic Stay", meta: "Universidad Nacional del Santa · Dec 2025" },
       { title: "Drones: Technology Solutions for Engineering", meta: "Universidad Nacional del Santa · Jun 2025" },
     ].map((certificate, index) => ({ ...certificateAssets[index], ...certificate })),
   },
