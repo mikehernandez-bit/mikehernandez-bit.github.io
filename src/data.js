@@ -227,7 +227,7 @@ const content = {
       },
       {
         ...projectAssets.yolo,
-        label: "Investigación · En desarrollo",
+        label: "Investigación · 2025 – 2026",
         subtitle: "Visión por computadora aplicada a la seguridad industrial.",
         description: "Investigación sobre detección de equipos de protección personal con modelos YOLO. Explora inferencia en tiempo real y compara arquitecturas para detección multiclase.",
         impact: "Explora cómo identificar equipos de protección en video y evaluar el desempeño de distintos modelos.",
@@ -417,7 +417,7 @@ const content = {
       },
       {
         ...projectAssets.yolo,
-        label: "Research · In progress",
+        label: "Research · 2025 – 2026",
         subtitle: "Computer vision applied to industrial safety.",
         description: "Research into personal protective equipment detection using YOLO models. It explores real-time inference and compares architectures for multiclass detection.",
         impact: "Explores how to identify protective equipment in video and evaluate the performance of different models.",
